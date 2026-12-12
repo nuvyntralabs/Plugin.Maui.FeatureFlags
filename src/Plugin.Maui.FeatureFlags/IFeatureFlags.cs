@@ -6,7 +6,7 @@ namespace Plugin.Maui.FeatureFlags;
 public interface IFeatureFlags : IDisposable
 {
     /// <summary>
-    /// Always <c>true</c> for Android, iOS, and the shared <c>net10.0</c> surface.
+    /// Always <c>true</c> for Android, iOS, and the shared <c>net11.0</c> surface.
     /// </summary>
     bool IsSupported { get; }
 
